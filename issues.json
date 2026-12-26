@@ -1,5 +1,11 @@
 [
  {
+  "id": "2026-12-26",
+  "title": "Hyperliquid 爆仓分布 2026-12-26（成交额前十标的）",
+  "desc": "快照 12-26 11:46，对比 12-25 20:05。BTC、ETH、ZEC、HYPE、SOL、XYZ100、ANT、SP500、XRP、XMR（含股票和指数合约）",
+  "published": "2026-12-26 12:01"
+ },
+ {
   "id": "2026-12-25",
   "title": "Hyperliquid 爆仓分布 2026-12-25（成交额前十标的）",
   "desc": "快照 12-25 20:05，对比 12-23 13:45。BTC、ETH、ZEC、ANT、HYPE、XYZ100、SP500、SOL、NVDA、SOXL（首次加入股票和指数合约）",
